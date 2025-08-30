@@ -116,8 +116,8 @@ combined_plot <- plot_flat + plot_robinson +
 print(combined_plot)
 
 # Saving Maps -------------------------------------------------------------
-ggsave("robinson_map.png", plot_robinson, width = 10, height = 6, dpi = 300)
-ggsave("flat_map.png", plot_flat, width = 10, height = 6, dpi = 300)
-ggsave("combined_maps.png", combined_plot, width = 16, height = 8, dpi = 300)
+ggsave("robinson_map.png", plot_robinson, width = 10, height = 6, dpi = 300, bg = "white")
+ggsave("flat_map.png", plot_flat, width = 10, height = 6, dpi = 300, bg = "white")
+ggsave("combined_maps.png", combined_plot, width = 16, height = 8, dpi = 300, bg = "white")
 
 print("Maps saved successfully.")
